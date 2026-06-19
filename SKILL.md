@@ -1,5 +1,5 @@
 ---
-name: fiction-writer
+name: fiction_writer
 description: |
   中文创意写作 skill，整合短篇小说生成与文字人味儿保留两大能力。
   适用场景：写小说、写故事、写短篇、写网文样章、写开篇钩子、
@@ -12,8 +12,9 @@ metadata:
   license: MIT
 ---
 
-# fiction-writer · 中文创意写作
+# 中文创意写作（fiction_writer）
 
+## 描述
 一个把「生成故事」和「保留人味儿」合并起来的写作 skill。
 
 两种用法：
