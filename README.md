@@ -11,9 +11,11 @@
 
 ### AISet 客户端
 
-AISet 客户端支持直接通过 `/` 命令调用 skill。
-
 下载地址：https://aiqianji.com/download/
+
+在聊天界面点击「agent」。
+
+输入：请帮我安装 https://github.com/icodebase-cn/fiction_writer
 
 ```
 /fiction-writer 帮我写一个武侠短篇，不会武功的书生误入江湖死局
